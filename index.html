@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuna Flix - 현재 상영 중</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">Nuna Flix</h1>
+      <nav class="nav">
+        <a href="#" class="nav-link active">홈</a>
+        <a href="#" class="nav-link">현재 상영</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h2 class="section-title">현재 상영 중인 영화</h2>
+      <p class="section-subtitle">지금 극장에서 만나보세요</p>
+    </section>
+
+    <section class="movies-section">
+      <div id="movies-container" class="movies-grid">
+        <!-- 영화 카드가 JavaScript로 채워짐 -->
+        <div id="loading" class="loading">영화 목록을 불러오는 중...</div>
+        <div id="error" class="error" style="display: none;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Powered by TMDB API · Nuna Flix</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
